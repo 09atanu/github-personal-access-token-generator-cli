@@ -55,12 +55,12 @@
     "babel-jest": "^23.0.0",
     "babel-preset-minify": "^0.4.0",
     "codecov": "^3.0.2",
-    "eslint": "^5.0.1",
-    "eslint-config-airbnb-base": "^13.0.0",
+    "eslint": "^9.39.2",
+    "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.13.0",
     "husky": "^0.14.3",
-    "jest": "^22.0.5",
-    "semantic-release": "^15.0.0",
+    "jest": "^30.2.0",
+    "semantic-release": "^19.0.3",
     "travis-deploy-once": "^5.0.0"
   },
   "dependencies": {
@@ -68,7 +68,7 @@
     "babel-plugin-transform-runtime": "^6.23.0",
     "clipboardy": "^1.2.3",
     "commander": "^2.12.1",
-    "inquirer": "^6.0.0",
+    "inquirer": "^13.1.0",
     "inquirer-autocomplete-prompt": "^1.0.0"
   }
 }
